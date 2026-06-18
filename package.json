@@ -1,0 +1,23 @@
+{
+  "name": "backend-02---rest-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "install": "^0.13.0",
+    "mongoose": "^9.7.0",
+    "multer": "^2.2.0",
+    "nodemon": "^3.1.14",
+    "npm": "^11.17.0"
+  }
+}
